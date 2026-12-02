@@ -5,6 +5,11 @@ import { type Locale } from "@src/customTypes/Locale";
 import { appBaseUrl } from "@utils/urls";
 import styles from "./Layout.module.css";
 
+interface Props {
+  title?: string;
+}
+
+const { title = "Varsler - nav.no" } = Astro.props;
 const currentLocale: Locale = Astro.currentLocale as Locale;
 
 import "./global.css";
@@ -49,7 +54,7 @@ const { DECORATOR_HEAD_ASSETS, DECORATOR_HEADER, DECORATOR_FOOTER, DECORATOR_SCR
     <meta name="viewport" content="width=device-width" />
     <meta name="generator" content={Astro.generator} />
     <meta name="robots" content="noindex" />
-    <title>Varsler</title>
+    <title>{title}</title>
     <link
       rel="preload"
       href="https://cdn.nav.no/aksel/@navikt/ds-css/8.10.4/index.min.css"
