@@ -21,8 +21,8 @@ importers:
         specifier: 1.1.0
         version: 1.1.0(nanostores@1.5.5)(react@18.3.1)
       '@navikt/aksel-icons':
-        specifier: 8.23.1
-        version: 8.23.1
+        specifier: 8.23.2
+        version: 8.23.2
       '@navikt/astro-auth':
         specifier: 1.0.9
         version: 1.0.9(astro@7.4.13(@types/node@24.0.14)(esbuild@0.28.2)(tsx@4.22.1)(yaml@2.9.1))
@@ -979,9 +979,6 @@ packages:
     peerDependencies:
       '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3
       '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3
-
-  '@navikt/aksel-icons@8.23.1':
-    resolution: {integrity: sha512-c07DAdYtpt0DO/pfmLMXM31DPVI+m7mkA3qZ+zY/RuDCDgwlHpNsMFN23ddF1kbf/YXsTvMbxx0x42cBzCKqdQ==, tarball: https://npm.pkg.github.com/download/@navikt/aksel-icons/8.23.1/79d51d70ed84fed0c7193a47b634fc9752344214}
 
   '@navikt/aksel-icons@8.23.2':
     resolution: {integrity: sha512-xeDJGv3KirGHu81ia2SCQ3unA198f0JuOUgyYVD+XYP2L9e82GsTNmC10CUjksLjK6JZgcrdJmYY7yOTJIRx2g==, tarball: https://npm.pkg.github.com/download/@navikt/aksel-icons/8.23.2/5e08ff39bcc83b9c5da45941c483c4b2b485b0a2}
@@ -3883,8 +3880,6 @@ snapshots:
       '@emnapi/runtime': 1.11.3
       '@tybys/wasm-util': 0.10.3
     optional: true
-
-  '@navikt/aksel-icons@8.23.1': {}
 
   '@navikt/aksel-icons@8.23.2': {}
 
