@@ -41,6 +41,7 @@
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
     "@biomejs/biome": "2.6.9",
+    "@emnapi/runtime": "1.11.3",
     "@navikt/astro-mocks": "0.1.5",
     "@playwright/test": "1.65.1",
     "@testing-library/dom": "10.4.2",
