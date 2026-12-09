@@ -57,10 +57,5 @@
   },
   "engines": {
     "node": ">=24.15.0"
-  },
-  "pnpm": {
-    "overrides": {
-      "vite": "8.1.3"
-    }
   }
 }
